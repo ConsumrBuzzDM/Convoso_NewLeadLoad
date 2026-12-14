@@ -42,12 +42,14 @@ Re-draft it:
 
 | Field | Value |
 |---|---|
-| Status | Approved |
+| Status | In progress |
 | Assigned to | devin |
-| Branch | - |
+| Branch | directive/convoso-newleadload-roadmap-replan-2026-12-04-directive |
 | Base branch | - |
+| Base commit | 20e87740752c4823665d5cfe011b278ea1b7be82 |
 
 **Status log**
 - 2026-12-04 06:26 · agentflow-tick · none → Queued — roadmap is stale - `reviewed` passed `replan_after_days`
 - 2026-12-14 13:42 · claude-app-tower (delegated) · Queued → Approved — lint override: Docs-only roadmap re-draft; proof is the criteria checklist; under delegate.band-normal
+- 2026-12-14 17:44 · dispatcher · Approved → In progress — dispatched devin on work-tower in C:\Github\.worktrees\Convoso_NewLeadLoad--convoso-newleadload-roadmap-replan-2026-12-04-directive; lane=default; model=swe-2-1-high; perm=accept-edits; persona=steady-builder; agent_id=01M9VBN7V5J13N08FJV4NARET6
 <!-- queue:end -->
