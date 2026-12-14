@@ -42,11 +42,12 @@ Re-draft it:
 
 | Field | Value |
 |---|---|
-| Status | Queued |
+| Status | Approved |
 | Assigned to | devin |
 | Branch | - |
 | Base branch | - |
 
 **Status log**
 - 2026-12-04 06:26 · agentflow-tick · none → Queued — roadmap is stale - `reviewed` passed `replan_after_days`
+- 2026-12-14 13:42 · claude-app-tower (delegated) · Queued → Approved — lint override: Docs-only roadmap re-draft; proof is the criteria checklist; under delegate.band-normal
 <!-- queue:end -->
