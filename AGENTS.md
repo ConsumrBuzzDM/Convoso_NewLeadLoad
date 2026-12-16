@@ -162,3 +162,13 @@ against actual pasted output. Concretely:
    loaded in his browser.
 2. **No automated tests.** Manually verify against a real CRM disposition
    flow before calling a change done.
+
+## Branches and worktrees
+
+Follow `C:\Github\Agents\BRANCHING.md` (cross-repo model, 2026-12-16; deletion protocol in `AgentFlow/docs/BRANCH_STANDARD.md`).
+
+- Trunk is `main`. Branch from a freshly fetched `origin/main`; names are `feat|fix|chore|docs|hotfix/<slug>`, `directive/<slug>` (queue) or `agent/<name>-<yyyymmdd>-<slug>`.
+- One worktree per task: `git worktree add C:\Github\.worktrees\Convoso_NewLeadLoad--<slug> -b <branch> origin/main`. When the PR merges, remove the worktree (`git worktree remove`, no force) and delete the branch locally and on origin.
+- Do not delete, rewrite or reuse a branch or worktree you did not create, or one with uncommitted changes, an open PR or activity in the last 48 hours.
+- If this repo deploys, tag each deploy `deploy/<service>-<sha8>`; a deployed commit must be an ancestor of `main` (reconcile first if it is not).
+- Branch hygiene is reported weekly by `Agents/tools/workspace_health_check.py`; restore a removed branch from its `archive/<name>-<date>` tag (see BRANCHING.md, Restore).
